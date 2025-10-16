@@ -1,5 +1,5 @@
 //extends skeleton so still has enemy abstract class, plus implements two interfaces
-public class bossSkeleton extends skeleton implements bossIntroduction, BossDefeat{
+public class bossSkeleton extends skeleton implements bossIntroduction, BossDefeat {
 
     bossSkeleton(String type, int health, int damage) {
         super(type, health, damage);

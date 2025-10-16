@@ -1,8 +1,8 @@
 //check boss skeleton for reasoning
-public class bossZombie extends zombie implements bossIntroduction, BossDefeat{
+public class bossZombie extends zombie implements bossIntroduction, BossDefeat {
     /**
      *
-     * @param type tells the type of enemy this is
+     * @param type   tells the type of enemy this is
      * @param health tells the base health
      * @param damage tells base damage
      */
